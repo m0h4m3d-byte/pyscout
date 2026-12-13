@@ -36,9 +36,9 @@
 | الملف | إيه ده |
 |---|---|
 | `pyscout.py` | السكربت كله: الفحوصات التلاتة والـ CLI. |
-| `pyscout-help.png` | صورة خيارات سطر الأوامر. |
-| `pyscout-scan.png` | صورة فحص على صفحة فيها ثغرتين. |
-| `pyscout-scan-clean.png` | صورة فحص على صفحة متظبطة، مفيش نتايج. |
+| `pyscout-help.jpg` | صورة خيارات سطر الأوامر. |
+| `pyscout-scan.jpg` | صورة فحص على صفحة فيها ثغرتين. |
+| `pyscout-scan-clean.jpg` | صورة فحص على صفحة متظبطة، مفيش نتايج. |
 
 ### التثبيت والتشغيل
 
@@ -123,9 +123,9 @@ The five headers it checks:
 | File | What it is |
 |---|---|
 | `pyscout.py` | The whole script: the three checks and the CLI. |
-| `pyscout-help.png` | A screenshot of the command-line options. |
-| `pyscout-scan.png` | A screenshot of a scan on a page with two findings. |
-| `pyscout-scan-clean.png` | A screenshot of a scan on a hardened page, no findings. |
+| `pyscout-help.jpg` | A screenshot of the command-line options. |
+| `pyscout-scan.jpg` | A screenshot of a scan on a page with two findings. |
+| `pyscout-scan-clean.jpg` | A screenshot of a scan on a hardened page, no findings. |
 
 ### Install and run
 
