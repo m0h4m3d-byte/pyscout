@@ -133,6 +133,7 @@ def scan_website(target_url):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="PyScout: A basic Python-based web vulnerability scanner.",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
         Examples:
           python pyscout.py -u http://testphp.vulnweb.com/
