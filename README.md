@@ -49,7 +49,7 @@ python pyscout.py -u http://example.com/
 
 `-u` أو `--url` مطلوب. لو مبعتش `http://` أو `https://` في أول الرابط، السكربت بيضيف `http://` لوحده.
 
-![خيارات سطر الأوامر](pyscout-help.png)
+![خيارات سطر الأوامر](pyscout-help.jpg)
 
 ### شكل الناتج
 
@@ -57,13 +57,13 @@ python pyscout.py -u http://example.com/
 python pyscout.py -u http://127.0.0.1:8000/
 ```
 
-![نتيجة فحص على صفحة فيها XSS وهيدرز ناقصة](pyscout-scan.png)
+![نتيجة فحص على صفحة فيها XSS وهيدرز ناقصة](pyscout-scan.jpg)
 
 كل سطر بيبدأ بعلامة: `[*]` خطوة بيعملها، `[+]` حاجة تمام، `[!]` لقى مشكلة، `[-]` خطأ في الفحص نفسه زي timeout أو اتصال مرفوض. في الآخر بلوك ملخص فيه عدد النتايج وأسماؤها، أو رسالة إن مفيش حاجة اتلقت.
 
 ### نفس الأداة على صفحة متظبطة
 
-![نتيجة فحص على صفحة مفيهاش نتايج](pyscout-scan-clean.png)
+![نتيجة فحص على صفحة مفيهاش نتايج](pyscout-scan-clean.jpg)
 
 ### المكتبات
 
@@ -136,7 +136,7 @@ python pyscout.py -u http://example.com/
 
 `-u` or `--url` is required. If the URL has no `http://` or `https://` in front, the script adds `http://` itself.
 
-![The command-line options](pyscout-help.png)
+![The command-line options](pyscout-help.jpg)
 
 ### What the output looks like
 
@@ -144,13 +144,13 @@ python pyscout.py -u http://example.com/
 python pyscout.py -u http://127.0.0.1:8000/
 ```
 
-![A scan on a page with XSS and missing headers](pyscout-scan.png)
+![A scan on a page with XSS and missing headers](pyscout-scan.jpg)
 
 Every line starts with a marker: `[*]` a step it is running, `[+]` something is fine, `[!]` it found a problem, `[-]` an error in the check itself such as a timeout or a refused connection. At the end there is a summary block with the number of findings and their names, or a message that nothing was found.
 
 ### The same tool on a hardened page
 
-![A scan on a page with no findings](pyscout-scan-clean.png)
+![A scan on a page with no findings](pyscout-scan-clean.jpg)
 
 ### Tech stack
 
