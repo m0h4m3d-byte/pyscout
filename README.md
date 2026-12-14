@@ -43,7 +43,7 @@
 ### التثبيت والتشغيل
 
 ```
-pip install requests
+pip install -r requirements.txt
 python pyscout.py -u http://example.com/
 ```
 
@@ -67,7 +67,7 @@ python pyscout.py -u http://127.0.0.1:8000/
 
 ### المكتبات
 
-بايثون 3، ومكتبة `requests` فقط. والباقي من المكتبة القياسية: `argparse` لواجهة سطر الأوامر و `re` للمطابقة. لا يوجد `requirements.txt` في المستودع، لذا فالتبعية الوحيدة التي تحتاج إلى تثبيتها هي `requests`.
+بايثون 3، ومكتبة `requests` فقط. والباقي من المكتبة القياسية: `argparse` لواجهة سطر الأوامر و `re` للمطابقة. التبعية الوحيدة هي `requests`، وهي مسجّلة في `requirements.txt`.
 
 ### ما لا تفعله الأداة
 
@@ -132,7 +132,7 @@ The five headers it checks:
 ### Install and run
 
 ```
-pip install requests
+pip install -r requirements.txt
 python pyscout.py -u http://example.com/
 ```
 
@@ -156,7 +156,7 @@ Every line starts with a marker: `[*]` a step it is running, `[+]` something is 
 
 ### Tech stack
 
-Python 3, and `requests` for the HTTP calls. Everything else is the standard library: `argparse` for the CLI and `re` for matching. There is no `requirements.txt` in the repo, so `requests` is the only dependency to install.
+Python 3, and `requests` for the HTTP calls. Everything else is the standard library: `argparse` for the CLI and `re` for matching. `requests` is the only dependency, and it is listed in `requirements.txt`.
 
 ### What it does not cover
 
